@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T09:20:18Z",
+    "generatedAt": "2026-12-04T16:18:39Z",
     "source": "https://rebrickable.com/downloads/",
     "numThemes": 407,
     "themesKeys": ["id", "name", "parentId"],
     "numParentThemes": 143,
-    "numSets": 18518,
+    "numSets": 18519,
     "setsKeys": ["id", "name", "numPieces", "numFigurines", "releaseYear", "themeId"],
     "setsImageUrl": "https://cdn.rebrickable.com/media/sets/{id}.jpg"
   },
@@ -7592,6 +7592,7 @@
     ["42245-1","Blue Helicopter",null,null,2027,1],
     ["42246-1","Monster Jam Classroom Crusher Pull-Back",null,null,2027,1],
     ["42247-1","Monster Jam DinoSPIKE Pull-Back",null,null,2027,1],
+    ["42248-1","Ferrari F80",null,null,2027,1],
     ["42249-1","Monster Jam Grave Digger Wheelie",null,null,2027,1],
     ["4225-1","Challenger Set 350",244,1,1998,470],
     ["42250-1","BMW M 1000 RR Motorcycle",null,null,2027,1],
