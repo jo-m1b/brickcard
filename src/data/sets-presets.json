@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T16:18:39Z",
+    "generatedAt": "2026-12-05T16:30:06Z",
     "source": "https://rebrickable.com/downloads/",
     "numThemes": 407,
     "themesKeys": ["id", "name", "parentId"],
     "numParentThemes": 143,
-    "numSets": 18519,
+    "numSets": 18520,
     "setsKeys": ["id", "name", "numPieces", "numFigurines", "releaseYear", "themeId"],
     "setsImageUrl": "https://cdn.rebrickable.com/media/sets/{id}.jpg"
   },
@@ -17795,6 +17795,7 @@
     ["BOWDOIN-1","Bowdoin Polar Bear",36,null,2013,598],
     ["BRAINTREE-1","LEGO Store Grand Opening Exclusive Commemorative Set, South Shore Plaza, Braintree, MA",58,null,2008,408],
     ["BRANDENBURGTOR-1","Brandenburg Tor",34,null,2024,408],
+    ["BRICKCON-1","Pokéball",14,null,2026,598],
     ["BRICKSWORLD3-1","Ice Hockey - Resorts World Sentosa Grand Opening",147,null,2021,408],
     ["BULL-1","Bull",64,null,2019,408],
     ["BUNNY-1","Bunny",32,null,2019,229],
