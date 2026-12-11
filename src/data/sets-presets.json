@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generatedAt": "2026-12-09T22:41:39Z",
+    "generatedAt": "2026-12-11T00:32:03Z",
     "source": "https://rebrickable.com/downloads/",
     "numThemes": 407,
     "themesKeys": ["id", "name", "parentId"],
     "numParentThemes": 143,
-    "numSets": 18536,
+    "numSets": 18537,
     "setsKeys": ["id", "name", "numPieces", "numFigurines", "releaseYear", "themeId"],
     "setsImageUrl": "https://cdn.rebrickable.com/media/sets/{id}.jpg"
   },
@@ -7794,6 +7794,7 @@
     ["43033-1","2026 U.S. Soccer National Team Jersey",167,2,2026,787],
     ["4304-1","Chopper Cop",24,1,1998,94],
     ["4305-1","Xcyber",36,1,1997,144],
+    ["43057-1","F1 Race Week Calendar 2027",null,null,2027,787],
     ["43058-1","Ferrari SF-26 F1 Car",null,null,2027,787],
     ["43059-1","Cadillac MAC-26 F1 Car",null,null,2027,787],
     ["4306-1","Rings",15,null,1980,668],
