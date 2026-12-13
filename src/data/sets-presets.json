@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generatedAt": "2026-12-12T23:18:05Z",
+    "generatedAt": "2026-12-13T23:00:46Z",
     "source": "https://rebrickable.com/downloads/",
     "numThemes": 407,
     "themesKeys": ["id", "name", "parentId"],
     "numParentThemes": 143,
-    "numSets": 18540,
+    "numSets": 18541,
     "setsKeys": ["id", "name", "numPieces", "numFigurines", "releaseYear", "themeId"],
     "setsImageUrl": "https://cdn.rebrickable.com/media/sets/{id}.jpg"
   },
@@ -9082,7 +9082,7 @@
     ["5005216-1","Minifigures Pack",null,null,2016,507],
     ["5005217-1","Death Star Ultimate Kit",null,null,2016,158],
     ["5005230-1","Zane's Kendo Training Pod",28,1,2018,435],
-    ["5005231-1","Training Kit",22,null,2018,435],
+    ["5005231-1","Training Kit",25,null,2018,435],
     ["5005236-1","Friends Clubhouse",29,1,2018,494],
     ["5005237-1","Friendship Rings",31,null,2018,494],
     ["5005238-1","Pet Go-Kart Racers",60,null,2018,494],
@@ -18411,6 +18411,7 @@
     ["L0002207-1","Acid Monster",8,1,2026,435],
     ["L0002208-1","Arin",12,1,2026,435],
     ["L0002209-1","Loyalist",7,1,2026,435],
+    ["L0002210-1","Kai",6,1,2026,435],
     ["L0002212-1","Zane-Mech",99,null,2026,435],
     ["L0002213-1","Kai vs. Rox",13,2,2026,435],
     ["L0002214-1","Jay and Mutation Monster",24,2,2026,435],
