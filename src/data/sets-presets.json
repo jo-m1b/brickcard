@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17T14:33:19Z",
+    "generatedAt": "2026-12-18T14:16:28Z",
     "source": "https://rebrickable.com/downloads/",
     "numThemes": 407,
     "themesKeys": ["id", "name", "parentId"],
     "numParentThemes": 143,
-    "numSets": 18542,
+    "numSets": 18544,
     "setsKeys": ["id", "name", "numPieces", "numFigurines", "releaseYear", "themeId"],
     "setsImageUrl": "https://cdn.rebrickable.com/media/sets/{id}.jpg"
   },
@@ -8856,6 +8856,7 @@
     ["5002512-1","Gold Leader's Y-Wing Starfighter and Watch Bundle",null,null,2013,158],
     ["5002513-1","Hoth Echo Base and Watch Bundle",null,null,2013,158],
     ["5002514-1","Palpatine's Arrest and Watch Bundle",null,null,2013,158],
+    ["50028-1","Year of the Goat",null,null,2026,779],
     ["5002812-1","Classic Spaceman Minifigure",18,2,2014,126],
     ["5002813-1","Train Ornament",26,null,2014,228],
     ["5002919-1","Scenery and Dagger Trap",25,null,2015,435],
@@ -9256,6 +9257,7 @@
     ["5009626-1","Fish Tank",150,null,2025,598],
     ["5009806-1","Retro Space Explorer",150,1,2025,598],
     ["5009823-1","Fish Tank Filter & Fish Food",177,null,2025,598],
+    ["5009898-2","Minifigure Shaped Cushion",null,null,2026,301],
     ["5009934-1","Dragonfly Garden",154,null,2026,769],
     ["501-3","JUMBO Pull Toy",9,null,1966,369],
     ["5010005-1","Lucky Money Bag",49,null,2026,408],
