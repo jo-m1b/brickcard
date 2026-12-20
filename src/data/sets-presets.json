@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T14:16:28Z",
+    "generatedAt": "2026-12-20T13:40:37Z",
     "source": "https://rebrickable.com/downloads/",
     "numThemes": 407,
     "themesKeys": ["id", "name", "parentId"],
     "numParentThemes": 143,
-    "numSets": 18544,
+    "numSets": 18545,
     "setsKeys": ["id", "name", "numPieces", "numFigurines", "releaseYear", "themeId"],
     "setsImageUrl": "https://cdn.rebrickable.com/media/sets/{id}.jpg"
   },
@@ -9257,7 +9257,6 @@
     ["5009626-1","Fish Tank",150,null,2025,598],
     ["5009806-1","Retro Space Explorer",150,1,2025,598],
     ["5009823-1","Fish Tank Filter & Fish Food",177,null,2025,598],
-    ["5009898-2","Minifigure Shaped Cushion",null,null,2026,301],
     ["5009934-1","Dragonfly Garden",154,null,2026,769],
     ["501-3","JUMBO Pull Toy",9,null,1966,369],
     ["5010005-1","Lucky Money Bag",49,null,2026,408],
@@ -18458,9 +18457,11 @@
     ["L0002255-1","Steve, Creeper and Pig",null,null,2026,577],
     ["L0002256-1","Hero with Chest and Endermite",14,1,2026,577],
     ["L0002258-1","Hero and Snow Golem",29,2,2026,577],
+    ["L0002259-1","Hero with Zombie and Slime",14,2,2026,577],
     ["L0002260-1","Magma Cube",39,1,2026,577],
     ["L0002261-1","Raptor and Volcano",28,null,2026,602],
     ["L0002262-1","Raptor in Enclosure",16,null,2026,602],
+    ["L0002263-1","Raptor with Nest",16,null,2026,602],
     ["L0002265-1","Kitten and Vet's Office",24,null,2026,494],
     ["L0002266-1","Corgi and Ice Cream Stand",16,null,2026,494],
     ["L0002270-1","Mr. Freeze & Snowman",12,1,2026,697],
