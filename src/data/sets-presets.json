@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T14:44:43Z",
+    "generatedAt": "2026-12-28T18:04:19Z",
     "source": "https://rebrickable.com/downloads/",
     "numThemes": 407,
     "themesKeys": ["id", "name", "parentId"],
     "numParentThemes": 143,
-    "numSets": 18555,
+    "numSets": 18556,
     "setsKeys": ["id", "name", "numPieces", "numFigurines", "releaseYear", "themeId"],
     "setsImageUrl": "https://cdn.rebrickable.com/media/sets/{id}.jpg"
   },
@@ -8863,6 +8863,7 @@
     ["50028-1","Year of the Goat",167,null,2026,779],
     ["5002812-1","Classic Spaceman Minifigure",18,2,2014,126],
     ["5002813-1","Train Ornament",26,null,2014,228],
+    ["50029-1","Ticket Booth",null,null,2027,721],
     ["5002919-1","Scenery and Dagger Trap",25,null,2015,435],
     ["5002920-1","Accessory Pack",27,null,2015,435],
     ["5002928-1","Party Polybag",11,null,2015,494],
